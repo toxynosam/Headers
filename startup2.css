@@ -1,0 +1,211 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: DM Sans, sans-serif;
+    padding: 2rem 4rem;
+    background-color: #2F1893;
+
+}
+
+span{
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+
+li{
+    list-style: none;
+    
+}
+
+.primary-button{
+    border: none;
+    background: #482BE7;
+    padding: 10px 20px;
+    border-radius: 999px;
+    color: #fff;
+}
+
+.hero-section{
+    margin-top: 8rem;
+     flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+h1{
+    font-size: 70px;
+    color: #fff;
+    text-align: center;
+    width: 45%;
+}
+
+p{
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 20px;
+    width: 30%;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+input{
+    padding: 15px 15px;
+    width: 30%;
+    background-color: transparent;
+    border: 1px solid #ffffff39;
+    border-radius: 999px;
+}
+
+.secondary-button{
+    background: #25DAC5;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 999px;
+    color: #fff;
+}
+
+.paragraph{
+    width: auto;
+   
+
+}
+
+form{
+    text-align: center;
+    margin-top: 60px;
+}
+
+.menu{
+    display: none;
+}
+
+.box1{
+    background-color: blue;
+    height: 200px;
+    width: 200px;
+
+}
+.box2{
+    background-color: yellow;
+    height: 200px;
+    width: 200px;
+
+}
+.box3{
+    background-color: green;
+    height: 200px;
+    width: 200px;
+
+}
+.box4{
+    background-color: brown;
+    height: 200px;
+    width: 200px;
+
+}
+
+.boxes{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+/* for smaller screen */
+
+@media (max-width:768px){
+    body{
+        padding: 30px 50px;
+        overflow-x: none;
+    }
+
+    nav ul{
+        display: none;
+    }
+
+    .primary-button{
+        display: none;
+    }
+
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu{
+        display: inline-block;
+        color: white;
+    }
+
+    h1{
+        font-size: 45px;
+        width: 100%;
+    }
+
+    p{
+        width: 100%;
+    }
+
+    form{
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    input{
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .paragraph{
+        font-size: 14px;
+    }
+
+    .boxes{
+        display: flex;
+        flex-direction: column;
+    }
+}
+

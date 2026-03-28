@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 3rem 6rem;
+    font-family: DM Sans, "Sans Serif";
+}
+
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+span{
+    font-size: 25px;
+    font-weight: bold;
+    color: #1E0E62;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+nav a{
+    text-decoration: none;
+    color: #15143966;
+}
+
+ul li{
+    list-style: none;
+}
+
+.buttons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.btn1{
+    border: none;
+    background: none;
+    color: #15143966;
+    font-size: 14px;
+}
+
+.btn2{
+    color: #fff;
+    background: #25DAC5;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.menu{
+    display: none;
+}
+
+.hero-top{
+    margin-top: 8rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    font-size: 70px;
+    color: #1E0E62;
+    font-weight: bold;
+}
+
+p{
+    color: #15143966;
+    font-size: 18px;
+    font-weight: bold;
+    width: 30%;
+    margin-top: 20px;
+    text-align: center;
+
+}
+
+.btns{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 6rem;
+}
+
+.btn3{
+    background: #25DAC5;
+    border: none;
+    color: #fff;
+    padding: 20px 50px;
+    border-radius: 999px;
+    font-size: 14px;
+}
+
+.btn4{
+    border: none;
+    background: none;
+    margin-top: 30px;
+    color: #25DAC5;
+    font-size: 14px;
+}
+
+@media (max-width: 768px){
+    body{
+        overflow-x: hidden;
+        padding: 20px 25px;
+    }
+
+    nav ul{
+        display: none;
+    }
+
+    .buttons{
+        display: none;
+    }
+
+    span{
+        font-size: 20px;
+    }
+
+    .menu{
+        display: block;
+    }
+
+    h1{
+        font-size: 60px;
+        text-align: center;
+    }
+
+    p{
+        font-size: 14px;
+        width: 90%;
+    }
+
+    .btn3{
+        width: 100%;
+    }
+}

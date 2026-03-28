@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    padding: 2rem 6rem;
+    font-family: DM Sans, "Sans Serif";
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.left-nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.left-nav ul, .right-nav ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+span{
+    font-size: 20px;
+    font-weight: bold;
+    color: #1E0E62;
+}
+
+ul li{
+    list-style: none;
+    color: #15143966;
+}
+
+ul a{
+    text-decoration: none;
+    color: #15143966;
+}
+
+.buttons{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.pry-btn{
+    border: none;
+    background: none;
+    color: #15143966;
+    font-size: 14px;
+}
+
+.sec-btn{
+    background: #25DAC5;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 999px;
+    color: #fff;
+    font-size: 14px;
+
+}
+
+.hero-section{
+    display: flex;
+    align-items: start;
+    margin-top: 8rem;
+    justify-content: space-between;
+    gap: 350px;
+}
+
+h1{
+    font-size: 40px;
+    color: #1E0E62;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 20px;
+}
+
+input{
+    padding: 15px 15px;
+    border-radius: 999px;
+    border: 1px solid #EBEAED;
+    width: 90%;
+}
+
+.button{
+    background-color: #25DAC5;
+    padding: 15px 15px;
+    border-radius: 999px;
+    width: 90%;
+    color: #fff;
+    border: none;
+}
+
+.hero-p{
+    color: #15143966;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.right-p{
+    color: #15143966;
+    font-size: 14px;
+    width: 60%;
+    line-height: 25px;
+}
+
+header{
+    position: sticky;
+    top: 0;
+}
+
+.menu{
+    display: none;
+}
+
+/* For Smaller Screens */
+
+@media(max-width:768px){
+    body{
+        padding: 20px 30px;
+        overflow-x: hidden;
+    }
+
+    .right-nav{
+        display: none;
+    }
+
+    .left-nav ul{
+        display: none;
+    }
+
+    
+}
